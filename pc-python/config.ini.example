@@ -1,0 +1,11 @@
+[serial]
+; Escribe aquí el puerto que aparezca en Arduino, por ejemplo COM3.
+port =
+baud = 115200
+
+[mysql]
+host = 127.0.0.1
+port = 3306
+database = alarma_pir_ldr
+user = root
+password = CAMBIA_ESTA_CLAVE

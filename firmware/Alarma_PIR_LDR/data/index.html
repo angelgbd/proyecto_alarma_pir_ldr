@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="10">
+  <title>Alarma PIR y luz</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="panel">
+    <header>
+      <p class="eyebrow">ESP32 · MONITOREO LOCAL</p>
+      <h1>Alarma PIR y luz</h1>
+      <p class="intro">Consulta el estado más reciente y cambia cuándo debe activarse la alarma.</p>
+    </header>
+
+    <section class="status-card" aria-labelledby="state-title">
+      <p id="state-title" class="eyebrow">ESTADO ACTUAL</p>
+      <p class="state">{{ESTADO}}</p>
+      <div class="readings">
+        <div>
+          <span class="label">Movimiento</span>
+          <strong>{{MOVIMIENTO}}</strong>
+        </div>
+        <div>
+          <span class="label">Sensor de luz</span>
+          <strong>{{LUZ}}</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="config-card" aria-labelledby="config-title">
+      <div>
+        <p class="eyebrow">CONFIGURACIÓN ACTUAL</p>
+        <h2 id="config-title">{{PARAMETRO}}</h2>
+      </div>
+      <form action="/config" method="post">
+        <label for="modo">Activar la alarma por movimiento:</label>
+        <select id="modo" name="modo">
+          <option value="noche" {{MODO_NOCHE_SELECTED}}>Solo cuando está oscuro</option>
+          <option value="siempre" {{MODO_SIEMPRE_SELECTED}}>Con cualquier nivel de luz</option>
+        </select>
+        <button type="submit">Guardar configuración</button>
+      </form>
+    </section>
+
+    <footer>La página se actualiza cada 3 segundos. Para abrirla, conéctate a la red Wi-Fi del ESP32 y visita 192.168.4.1.</footer>
+  </main>
+</body>
+</html>

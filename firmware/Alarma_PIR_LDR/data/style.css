@@ -1,0 +1,157 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef2f7;
+  color: #172033;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 32px 16px;
+  display: grid;
+  place-items: center;
+}
+
+.panel {
+  width: min(100%, 720px);
+  display: grid;
+  gap: 18px;
+}
+
+header,
+.status-card,
+.config-card {
+  border: 1px solid #dce3ed;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 36px rgb(20 35 60 / 8%);
+}
+
+header {
+  padding: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #53647c;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 6vw, 2.6rem);
+}
+
+.intro {
+  max-width: 55ch;
+  margin: 10px 0 0;
+  color: #53647c;
+  line-height: 1.55;
+}
+
+.status-card,
+.config-card {
+  padding: 24px 28px;
+}
+
+.state {
+  margin: 0 0 20px;
+  color: #12634f;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  font-weight: 750;
+}
+
+.readings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.readings div {
+  padding: 14px;
+  border-radius: 12px;
+  background: #f4f7fb;
+}
+
+.label {
+  display: block;
+  margin-bottom: 5px;
+  color: #53647c;
+  font-size: 0.9rem;
+}
+
+.readings strong {
+  font-size: 1.05rem;
+}
+
+h2 {
+  margin: 0 0 20px;
+  font-size: 1.3rem;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  font-weight: 650;
+}
+
+select,
+button {
+  min-height: 46px;
+  border-radius: 10px;
+  font: inherit;
+}
+
+select {
+  padding: 0 12px;
+  border: 1px solid #bcc8d8;
+  color: inherit;
+  background: #fff;
+}
+
+button {
+  margin-top: 4px;
+  padding: 0 16px;
+  border: 0;
+  color: #fff;
+  background: #176b57;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #105543;
+}
+
+footer {
+  padding: 4px 8px;
+  color: #53647c;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  header,
+  .status-card,
+  .config-card {
+    padding: 20px;
+  }
+
+  .readings {
+    grid-template-columns: 1fr;
+  }
+}

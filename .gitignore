@@ -1,0 +1,16 @@
+# Credenciales locales
+pc-python/config.ini
+pc-java/db.properties
+
+# Entornos y archivos generados
+pc-python/.venv/
+pc-java/target/
+**/__pycache__/
+*.py[cod]
+tmp/
+
+# Archivos del editor y del sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
